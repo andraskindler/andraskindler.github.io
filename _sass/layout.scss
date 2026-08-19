@@ -8,7 +8,7 @@ body {
 }
 
 // headings
-h1, h2 {
+h1, h2, h3 {
     font-weight: 300;
 }
 
@@ -23,7 +23,7 @@ p {
 }
 
 // Set `margin-bottom` to maintain vertical rhythm
-h1, h2, p, blockquote, ul, li {
+h1, h2, h3, p, blockquote, ul, li {
     margin-bottom: 16px;
 }
 
@@ -84,21 +84,38 @@ h1, h2, p, blockquote, ul, li {
 }
 
 // Post
-
 .post-deprecated-badge {
     font-weight: bold;
     background: #eceff1;
     padding: 8px;
+    border-radius: 4px;
 }
 
-// blockquote
+// Blockquote
 blockquote {
     background: #eceff1;
     vertical-align: middle;
     margin-inline-start: 20px;
     margin-inline-end: 20px;
+    border-radius: 4px;
 
     > p {
         padding: 8px;
+    }
+}
+
+// Code
+code {
+    background: #eceff1;
+    padding: 4px;
+    border-radius: 4px;
+}
+pre {
+    background: #eceff1;
+    padding: 4px 8px;
+    border-radius: 4px;
+
+    > code {
+        padding: 0px;
     }
 }
